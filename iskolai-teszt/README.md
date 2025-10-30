@@ -1,0 +1,2 @@
+# iskolai-teszt
+parancsok
